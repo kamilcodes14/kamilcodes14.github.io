@@ -135,6 +135,32 @@ export const certifications = [
     description: "NASA Open Science Essentials learning program.",
     file: "/certificates/nasa-open-science-essentials.pdf",
   },
+  ,
+  {
+    title: "Fundamentals of Remote Sensing",
+    issuer: "NASA ARSET",
+    date: "9 December 2026",
+    dateTime: "2026-12-09",
+    credential: "Certificate of Completion",
+    description: "NASA ARSET training in the fundamentals of remote sensing.",
+    file: "https://drive.google.com/file/d/1YMooLTljK3yBdyVlDkJ4sKPecJZiBrw4/view?usp=drivesdk",
+  },
+  {
+    title: "Certified AI Engineer",
+    issuer: "Product Management Accelerator · AI PM Bootcamp",
+    credential: "Professional Certificate",
+    description: "AI Engineer certification through the PM Accelerator AI PM Bootcamp.",
+    file: "https://drive.google.com/file/d/1QAHFUaErMuyLq-eoHw0jC2e-lDfOzpWO/view?usp=drivesdk",
+  },
+  {
+    title: "National Science Olympiad 2026 — 3rd Position",
+    issuer: "Great Future Pakistan",
+    date: "22 May 2026",
+    dateTime: "2026-05-22",
+    credential: "National-level Award Certificate",
+    description: "Third-place award in the National Science Olympiad 2026.",
+    file: "https://drive.google.com/file/d/10qm-kSeehmF9aCGqmQGlpIABayCDRrAD/view?usp=drivesdk",
+  }
 ];
 
 export const publications = [
