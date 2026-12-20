@@ -142,7 +142,7 @@ export const certifications = [
     dateTime: "2026-12-09",
     credential: "Certificate of Completion",
     description: "NASA ARSET training in the fundamentals of remote sensing.",
-    file: "https://drive.google.com/file/d/1YMooLTljK3yBdyVlDkJ4sKPecJZiBrw4/view?usp=drivesdk",
+    file: "https://drive.google.com/file/d/1xhDZSCb_2Je2lohgM19Q4kw5hSQzgkvr/view?usp=drivesdk",
   },
   {
     title: "Certified AI Engineer",
