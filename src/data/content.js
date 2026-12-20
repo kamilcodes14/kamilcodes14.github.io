@@ -246,13 +246,22 @@ export const experience = [
 
 export const projects = [
   {
-    name: "Planet X + SpaceMind — AI Astronomy Research Observatory",
-    tag: "Personal Project · Space Research & Scientific Computing",
-    tech: ["Python", "NumPy", "SciPy", "Astropy", "Matplotlib", "RAG", "ChromaDB", "Supabase", "Groq", "Tavily", "JavaScript", "Three.js"],
+    name: "Planet X — 3D Space Observatory",
+    tag: "Personal Project · Interactive Astronomy",
+    tech: ["JavaScript", "Three.js", "WebGL", "3D Visualization", "Astronomy"],
     blurb:
-      "A unified space-exploration and scientific-research platform combining Planet X’s immersive 3D observatory with SpaceMind’s AI-powered astronomy workspace. Python leads the scientific-computing layer: astronomy data analysis, reproducible research workflows, orbital mechanics, exoplanet transit and Gaia catalogue studies, plus a retained local RAG research engine. The platform also supports cited AI research across web and scientific papers, NASA and astronomy data sources, and a Mission Lab for interactive calculations. Built with Python’s scientific ecosystem alongside Supabase-backed accounts and data services, Groq and Tavily integrations, and a Three.js-powered 3D universe.",
+      "An immersive, browser-based 3D observatory for exploring the universe. Planet X focuses on the visual and interactive space-exploration experience, with a Three.js-powered 3D environment and astronomy-inspired presentation.",
     live: "https://kamilcodes14.github.io/planet-x-sphere-x/",
     github: "https://github.com/kamilcodes14/planet-x-sphere-x",
+  },
+  {
+    name: "SpaceMind — AI Astronomy Research Workspace",
+    tag: "Personal Project · AI Research & Scientific Computing",
+    tech: ["Python", "NumPy", "SciPy", "Astropy", "Matplotlib", "RAG", "ChromaDB", "Supabase", "Groq", "Tavily", "JavaScript"],
+    blurb:
+      "An AI-powered astronomy and scientific-research workspace built separately from Planet X. SpaceMind focuses on cited research across scientific papers and web sources, astronomy-data analysis, reproducible workflows, orbital mechanics, exoplanet and Gaia-catalogue studies, and an interactive Mission Lab for scientific calculations.",
+    live: null,
+    github: "https://github.com/kamilcodes14/Spacemind",
   },
   {
     name: "SSPHex — Space Signal Receiver with RAG",
