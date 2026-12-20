@@ -135,7 +135,6 @@ export const certifications = [
     description: "NASA Open Science Essentials learning program.",
     file: "/certificates/nasa-open-science-essentials.pdf",
   },
-  ,
   {
     title: "Fundamentals of Remote Sensing",
     issuer: "NASA ARSET",
